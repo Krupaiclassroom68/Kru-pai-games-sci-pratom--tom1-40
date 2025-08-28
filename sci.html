@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kru Pai Classroom — วิทยาศาสตร์ เตรียมสอบเข้า ม.1 (Medium) — 40 ข้อ</title>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --brand:#2563eb; --accent:#f59e0b;
+    --ink:#0f172a; --muted:#64748b; --ok:#16a34a; --bad:#dc2626;
+    --shadow:0 10px 24px rgba(15,23,42,.08); --radius:18px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Prompt",system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--ink)}
+  .wrap{max-width:980px;margin:0 auto;padding:16px}
+  .brand{display:flex;align-items:center;gap:12px;margin-bottom:14px;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:10px 12px;border:2px solid rgba(37,99,235,.1)}
+  .logo-text{width:52px;height:52px;border-radius:14px;border:3px solid var(--accent);box-shadow:0 6px 16px rgba(37,99,235,.18);background:var(--brand);display:grid;place-items:center;font-weight:900;font-size:18px;color:#fff}
+  .kp-title{font-weight:900;font-size:clamp(18px,3.4vw,24px)}
+  .kp-sub{color:var(--muted);font-size:13px}
+  .badge{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--accent);color:#111827;font-weight:800;font-size:12px;margin-left:8px}
+  .badge-gray{background:#e5e7eb;color:#111827}
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;border:2px solid rgba(37,99,235,.08);margin-bottom:14px}
+  h1{margin:.2em 0 .4em 0;font-size:clamp(22px,5.5vw,32px)}
+  .muted{color:var(--muted)}
+  input[type="text"],input[type="number"]{width:100%;padding:12px 14px;border:2px solid #e5e7eb;border-radius:14px;font-size:18px}
+  button{cursor:pointer;border:none;border-radius:14px;padding:12px 16px;font-size:18px;font-weight:800;background:var(--brand);color:#fff;box-shadow:var(--shadow);transition:.15s transform ease}
+  button:hover{transform:translateY(-1px)}
+  .btn-ghost{background:#fff;color:#111827;border:2px solid rgba(37,99,235,.25)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:linear-gradient(90deg, rgba(37,99,235,.10), rgba(245,158,11,.14));border:2px solid rgba(37,99,235,.15);border-radius:18px;padding:12px}
+  .stat{background:#fff;border:2px solid rgba(37,99,235,.2);border-radius:14px;padding:8px 10px;display:flex;flex-direction:column;gap:4px;min-height:64px}
+  .stat .label{font-size:12px;letter-spacing:.3px;color:#475569}
+  .stat .value{font-size:18px;font-weight:900;line-height:1.1;color:#0f172a}
+  .question{background:#fff;border:2px dashed rgba(37,99,235,.35);border-radius:16px;padding:16px;font-size:clamp(18px,4.5vw,22px);text-align:center;margin:10px 0 14px 0}
+  .choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+  .choice{border:3px solid rgba(37,99,235,.25);background:#fff;border-radius:16px;padding:16px;display:flex;align-items:center;justify-content:center;gap:10px;font-size:clamp(18px,5.5vw,24px);font-weight:900;min-height:74px;user-select:none;transition:.12s ease}
+  .choice .label{font-weight:900;opacity:.7}
+  .choice:hover{transform:translateY(-1px);box-shadow:0 8px 16px rgba(37,99,235,.10)}
+  .choice.correct{border-color:var(--ok);background:#ecfdf5}
+  .choice.wrong{border-color:var(--bad);background:#fef2f2}
+  .choice.lock{pointer-events:none;opacity:.75}
+  .footer-actions{display:flex;gap:12px;justify-content:center;margin-top:14px}
+  .score-big{font-size:clamp(28px,7vw,48px);font-weight:900;margin:0;color:var(--brand)}
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .small{font-size:14px}
+  @media (max-width:520px){.wrap{padding:12px}.stats{grid-template-columns:repeat(2,1fr);gap:8px;padding:10px}.stat{min-height:60px}.stat .label{font-size:11px}.stat .value{font-size:17px}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo-text">KP</div>
+      <div>
+        <div class="kp-title">Kru Pai Classroom 
+          <span class="badge">Science</span>
+          <span class="badge badge-gray">Medium</span>
+          <span class="badge badge-gray">เตรียมสอบเข้า ม.1</span>
+        </div>
+        <div class="kp-sub">แบบทดสอบวิทยาศาสตร์ เตรียมสอบเข้า ม.1 — 40 ข้อ (Auto-Advance / Mobile Friendly)</div>
+      </div>
+    </div>
+
+    <!-- START -->
+    <section id="screen-start" class="card">
+      <h1>วิทยาศาสตร์ เตรียมสอบเข้า ม.1 (Medium)</h1>
+      <p class="muted">โจทย์ซับซ้อนขึ้น เน้นคิดวิเคราะห์ และสถานการณ์จริง</p>
+      <div class="grid-2">
+        <div>
+          <label class="muted">ชื่อผู้เล่น</label>
+          <input id="player" type="text" placeholder="เช่น อิงฟ้า, มะลิ..." />
+        </div>
+        <div>
+          <label class="muted">เวลาต่อข้อ (วินาที)</label>
+          <input id="sec" type="number" value="18" min="5" max="60" />
+          <div class="small muted" style="margin-top:6px">แก้ได้ เช่น 12, 15, 20</div>
+        </div>
+      </div>
+      <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+        <button id="btnStart">เริ่มเล่นเลย (40 ข้อ)</button>
+        <button class="btn-ghost" id="btnTry">ทดลอง 5 ข้อ</button>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section id="screen-game" class="card" style="display:none">
+      <div class="stats">
+        <div class="stat"><div class="label">ผู้เล่น</div><div class="value" id="whoName">-</div></div>
+        <div class="stat"><div class="label">ข้อที่</div><div class="value"><span id="qIdx">1</span>/<span id="qTotal">40</span></div></div>
+        <div class="stat"><div class="label">คะแนน</div><div class="value" id="score">0</div></div>
+        <div class="stat"><div class="label">เวลา</div><div class="value"><span id="time">18</span><small>s</small></div></div>
+      </div>
+
+      <div class="question" id="qText">—</div>
+      <div class="choices" id="choices"></div>
+
+      <div class="small muted" style="text-align:center;margin-top:8px">© Kru Pai Classroom</div>
+    </section>
+
+    <!-- END -->
+    <section id="screen-end" class="card" style="display:none">
+      <h1>สรุปคะแนน ✨</h1>
+      <p class="score-big"><span id="finalScore">0</span> / <span id="finalTotal">40</span></p>
+      <p class="muted">ระดับ <b>Medium</b> — เก่งมาก! ถ้าอยากลองยากกว่านี้ บอกข้าได้เลย</p>
+      <div class="footer-actions">
+        <button id="btnReplay">เล่นอีกครั้ง</button>
+        <button class="btn-ghost" id="btnBack">ย้อนกลับหน้าแรก</button>
+      </div>
+      <div class="small muted" style="text-align:center;margin-top:8px">© Kru Pai Classroom</div>
+    </section>
+  </div>
+
+<script>
+/* ====== คลังข้อสอบ 40 ข้อ (เตรียมสอบเข้า ม.1 — Medium) ====== */
+/* โจทย์เน้นประยุกต์ คิดวิเคราะห์ ตัวเลขไม่ยากเกินไปสำหรับ ม.1 */
+const QUESTIONS_BANK = [
+  // --- สารและสมบัติของสาร (10 ข้อ) ---
+  { q: "ผสมน้ำตาล 20 กรัม ลงในน้ำ 80 กรัม ได้สารละลายความเข้มข้นมวลต่อมวลเท่าใด", a: ["20%","25%","40%","80%"], ans: 0 },
+  { q: "ของผสมใดแยกได้ด้วยการระเหยแห้ง (evaporation) เหมาะสุด", a: ["เกลือในน้ำทะเล","แอลกอฮอล์กับน้ำ","ทรายปนกรวด","น้ำมันกับน้ำ"], ans: 0 },
+  { q: "อยากได้แอลกอฮอล์บริสุทธิ์จากแอลกอฮอล์ผสมน้ำ ควรใช้วิธีใด", a: ["การกรอง","การตกตะกอน","การกลั่นลำดับส่วน","การระเหย"], ans: 2 },
+  { q: "ทดสอบสารไม่ทราบชนิดด้วยลิตมัสแดงเปลี่ยนเป็นน้ำเงิน และ pH ~ 12 สารนั้นน่าจะเป็น", a: ["กรดอ่อน","กรดแก่","เบสอ่อน","เบสแก่"], ans: 3 },
+  { q: "สารสองชนิด A และ B มีความหนาแน่น 0.8 และ 1.2 g/cm³ เมื่อนำมาผสมกันจะลอย/จมอย่างไร", a: ["A ลอยบน B","B ลอยบน A","ลอยปนกัน","จมทั้งคู่"], ans: 0 },
+  { q: "หยดไอโอดีนลงในอาหาร 4 ชนิด ใดให้ผลเป็นสีน้ำเงิน–ดำ", a: ["นม","น้ำตาลทราย","กล้วยดิบบด","ไข่ขาว"], ans: 2 },
+  { q: "ต้องการแยกผงกำมะถันปนกับผงเหล็ก วิธีเร็วและเหมาะคือ", a: ["กลั่น","กรอง","ใช้แม่เหล็กดูด","ละลายน้ำแล้วกรอง"], ans: 2 },
+  { q: "สารละลายใดคาดว่ามีไอออน H+ มากที่สุด", a: ["pH=2","pH=5","pH=7","pH=9"], ans: 0 },
+  { q: "ผงชูรส (MSG) จัดเป็นสารประเภทใด", a: ["ธาตุ","สารประกอบ","สารผสมเนื้อเดียว","สารผสมไม่เนื้อเดียว"], ans: 1 },
+  { q: "เม็ดเลือดแดงแตก (hemolysis) เมื่ออยู่ในสารละลายแบบใด", a: ["ไฮเปอร์โทนิก","ไอโซโทนิก","ไฮโพโทนิก","คอลลอยด์"], ans: 2 },
+
+  // --- ชีววิทยา เซลล์/สิ่งมีชีวิต/นิเวศ (10 ข้อ) ---
+  { q: "โครงสร้างใดควบคุมการผ่านเข้า–ออกของสารในเซลล์", a: ["ผนังเซลล์","เยื่อหุ้มเซลล์","นิวเคลียส","คลอโรพลาสต์"], ans: 1 },
+  { q: "ในห่วงโซ่อาหาร: หญ้า → ตั๊กแตน → กบ → งู ผู้บริโภคลำดับที่ 2 คือ", a: ["หญ้า","ตั๊กแตน","กบ","งู"], ans: 2 },
+  { q: "ปลูกถั่วในห้องมืดและห้องสว่างเพื่อเทียบการเจริญเติบโต ตัวแปรตามคือ", a: ["แสงสว่าง","การรดน้ำ","ปริมาณปุ๋ย","ความสูงของต้นถั่ว"], ans: 3 },
+  { q: "พืชใบเลี้ยงเดี่ยวมีลักษณะสอดคล้องข้อใด", a: ["เส้นใบแบบร่างแห, รากแก้ว","เส้นใบขนาน, รากฝอย","ดอก 4–5 กลีบ, รากแก้ว","ท่อลำเลียงเรียงเป็นวงชัด"], ans: 1 },
+  { q: "โครงสร้างใดเกี่ยวข้องกับการลำเลียงน้ำและแร่ธาตุขึ้นสู่ใบมากที่สุด", a: ["ไซเล็ม","โฟลเอ็ม","ลิมฟาติก","ประสาท"], ans: 0 },
+  { q: "กินอาหารมันมาก เอนไซม์ใดช่วยย่อยโดยตรง", a: ["ไลเปส","แอมิเลส","เพปซิน","มอลเทส"], ans: 0 },
+  { q: "แอนติบอดีถูกสร้างขึ้นโดยเซลล์ชนิดใด", a: ["เม็ดเลือดแดง","เม็ดเลือดขาวชนิดบี","เกล็ดเลือด","นิวรอน"], ans: 1 },
+  { q: "การผสมพันธุ์เดี่ยว (Tt × Tt) โอกาสที่ลูกแสดงลักษณะเด่นเป็นเท่าใด", a: ["1/4","1/2","3/4","ทั้งหมด"], ans: 2 },
+  { q: "ผึ้งช่วยผสมเกสรให้มะม่วง เป็นความสัมพันธ์แบบใด", a: ["ปรสิต","ภาวะร่วมอาศัย","ภาวะได้ประโยชน์ร่วมกัน (mutualism)","การแข่งขัน"], ans: 2 },
+  { q: "ส่วนใดเป็นที่เกิดการแลกเปลี่ยนก๊าซของพืชเป็นหลัก", a: ["คิวติเคิล","ปากใบ","ท่อน้ำเลี้ยง","เรซิน"], ans: 1 },
+
+  // --- ฟิสิกส์ แรง/งาน/พลังงาน/แสง/ไฟฟ้า/เสียง (10 ข้อ) ---
+  { q: "เด็กยกกล่องมวล 5 kg ขึ้นสูง 2 m งานที่ทำประมาณเท่าใด (g≈10)", a: ["10 J","50 J","100 J","200 J"], ans: 2 },
+  { q: "รถเคลื่อนที่ด้วยความเร็วคงที่ 20 m/s นาน 10 s เดินทางได้กี่เมตร", a: ["20","100","200","400"], ans: 2 },
+  { q: "วัตถุตกอย่างอิสระ ทิศทางความเร่งของวัตถุเป็นอย่างไร", a: ["ขึ้น","ลง","ศูนย์","สลับขึ้นลง"], ans: 1 },
+  { q: "กระจกนูนให้ภาพของวัตถุจริงที่อยู่หน้ากระจกเป็นอย่างไร", a: ["จริง กลับหัว ขนาดเล็ก","เสมือน ตั้งตรง ขนาดเล็ก","จริง ตั้งตรง ขนาดเท่า","เสมือน ตั้งตรง ขนาดเท่า"], ans: 1 },
+  { q: "วงจรไฟฟ้าแบบขนาน ข้อใดถูกต้อง", a: ["แรงดันเท่ากันทุกสาขา","กระแสเท่ากันทุกสาขา","ความต้านทานรวมมากขึ้น","หลอดหนึ่งขาด วงจรดับทั้งหมด"], ans: 0 },
+  { q: "เครื่องใช้ไฟฟ้ากำลัง 1000 W ใช้เวลา 2 ชั่วโมง พลังงานที่ใช้คือ", a: ["2 kWh","2000 kWh","0.5 kWh","1000 Wh"], ans: 0 },
+  { q: "เสียงเดินทางได้เร็วที่สุดในสภาวะใด", a: ["ของแข็ง","ของเหลว","อากาศ","สุญญากาศ"], ans: 0 },
+  { q: "ทำไมแรงเสียดทานสถิตมักมากกว่าแรงเสียดทานจลน์ในคู่ผิวเดียวกัน", a: ["ผิวขรุขระขึ้น","แรงปฏิกิริยาตั้งฉากเพิ่ม","ต้องเริ่มเคลื่อนจึงต้องแรงมากกว่า","ค่าสัมประสิทธิ์เปลี่ยนตามอุณหภูมิ"], ans: 2 },
+  { q: "พลังงานศักย์ยืดหยุ่นของสปริงเป็นศูนย์เมื่อใด", a: ["เมื่อยืดสูงสุด","เมื่อหดสูงสุด","เมื่อยาวเท่าความยาวสมดุล","ตลอดเวลา"], ans: 2 },
+  { q: "การเกิดรุ้งกินน้ำเกี่ยวข้องกับปรากฏการณ์ใด", a: ["สะท้อนในหยดน้ำอย่างเดียว","หักเห + สะท้อนภายในหยดน้ำ","การกระเจิงของรามัน","การเลี้ยวเบนผ่านเมฆ"], ans: 1 },
+
+  // --- โลก ดาราศาสตร์ และสิ่งแวดล้อม (10 ข้อ) ---
+  { q: "หินตะกอนเกิดเด่นจากกระบวนการใด", a: ["เย็นตัวของแมกมา","การทับถมและการอัดแน่น","การแปรสภาพด้วยความดันสูง","การตกผลึกจากสารละลายร้อน"], ans: 1 },
+  { q: "สถานการณ์ใดเสี่ยงดินถล่มมากที่สุด", a: ["ป่าชุ่มน้ำ รากแน่น","ลาดเขาสูงตัดถนน + ฝนหนัก","พื้นที่ราบดินเหนียว","ทะเลทรายแห้ง"], ans: 1 },
+  { q: "เครื่องบินพาณิชย์มักบินในชั้นใดเพราะอากาศนิ่งกว่า", a: ["โทรโพสเฟียร์ตอนล่าง","สตราโตสเฟียร์ตอนล่าง","มีโซสเฟียร์","เทอร์โมสเฟียร์"], ans: 1 },
+  { q: "แผ่นเปลือกโลกมหาสมุทรมุดลงใต้ทวีปเพราะเหตุใด", a: ["หนาแน่นน้อยกว่า","หนาแน่นมากกว่า","อุณหภูมิสูงกว่า","กระแสลมพัด"], ans: 1 },
+  { q: "ดาวเคราะห์ใดมีบรรยากาศหนาทำให้เกิดเรือนกระจกเด่นชัด", a: ["ศุกร์","อังคาร","พุธ","เสาร์"], ans: 0 },
+  { q: "การเผาไหม้เชื้อเพลิงฟอสซิลมากขึ้นส่งผลโดยตรงต่อก๊าซใด", a: ["O₂ เพิ่ม","CO₂ เพิ่ม","N₂ เพิ่ม","Ar เพิ่ม"], ans: 1 },
+  { q: "ลำดับการจัดการขยะอย่างยั่งยืน (เหมาะสุด)", a: ["กำจัด→รีไซเคิล→ลดใช้","ลดใช้→ใช้ซ้ำ→รีไซเคิล","ใช้ซ้ำ→กำจัด→ลดใช้","รีไซเคิล→ลดใช้→กำจัด"], ans: 1 },
+  { q: "ผู้สังเกตในบริเวณเงามืด (umbra) ของสุริยุปราคาจะเห็น", a: ["ดวงอาทิตย์บางส่วนถูกบัง","ดวงอาทิตย์ถูกบังทั้งหมด","ไม่เกิดการบังเลย","เห็นพระจันทร์เต็มดวง"], ans: 1 },
+  { q: "น้ำใต้ดินลดลงต่อเนื่องในเมืองใหญ่ ผลที่พบบ่อยคือ", a: ["แผ่นดินยกตัว","แผ่นดินทรุด","ภูเขาไฟระเบิด","สึนามิ"], ans: 1 },
+  { q: "ทุ่งหญ้าสะวันนาแตกต่างจากป่าฝนเขตร้อนเด่นชัดที่", a: ["ปริมาณฝนเฉลี่ยต่อปี","ชนิดดิน","ความยาวกลางวัน","ระยะห่างจากเส้นศูนย์สูตร"], ans: 0 }
+];
+
+/* ====== ยูทิล ====== */
+const $ = (q)=>document.querySelector(q);
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+/* ====== สถานะเกม ====== */
+let QUESTIONS = [];
+let idx = 0;
+let score = 0;
+let timer = null;
+let remain = 18;
+let QUESTION_TIME = 18;
+let trialMode = false;
+let autoNextDelay = 800;
+
+/* ====== DOM refs ====== */
+const screenStart = $("#screen-start");
+const screenGame  = $("#screen-game");
+const screenEnd   = $("#screen-end");
+const whoName = $("#whoName");
+const qIdx = $("#qIdx");
+const qTotal = $("#qTotal");
+const scoreEl = $("#score");
+const timeEl = $("#time");
+const qText = $("#qText");
+const choicesBox = $("#choices");
+const finalScore = $("#finalScore");
+const finalTotal = $("#finalTotal");
+
+/* ====== เรนเดอร์คำถาม ====== */
+const TH_LABELS = ["ก","ข","ค","ง"];
+function renderQuestion(){
+  const q = QUESTIONS[idx];
+  qIdx.textContent = idx+1;
+  qTotal.textContent = QUESTIONS.length;
+  qText.textContent = q.q;
+  choicesBox.innerHTML = "";
+  q.a.forEach((choiceText, i)=>{
+    const div = document.createElement("div");
+    div.className = "choice";
+    const spanL = document.createElement("span");
+    spanL.className = "label";
+    spanL.textContent = TH_LABELS[i] + ".";
+    const spanT = document.createElement("span");
+    spanT.textContent = choiceText;
+    div.appendChild(spanL);
+    div.appendChild(spanT);
+    div.onclick = ()=> handleAnswer(div, i === q.ans);
+    choicesBox.appendChild(div);
+  });
+  startTimer();
+}
+function lockChoices(){ [...choicesBox.children].forEach(c=>c.classList.add("lock")); }
+function showCorrect(){
+  [...choicesBox.children].forEach((c, i)=>{ if(i === QUESTIONS[idx].ans) c.classList.add("correct"); });
+}
+
+function handleAnswer(node, isCorrect){
+  stopTimer();
+  lockChoices();
+  if(isCorrect){ score++; scoreEl.textContent = score; node.classList.add("correct"); }
+  else{ node.classList.add("wrong"); showCorrect(); }
+  setTimeout(nextQuestion, autoNextDelay);
+}
+
+function startTimer(){
+  remain = QUESTION_TIME;
+  timeEl.textContent = remain;
+  clearInterval(timer);
+  timer = setInterval(()=>{
+    remain--; timeEl.textContent = remain;
+    if(remain<=0){ stopTimer(); lockChoices(); showCorrect(); setTimeout(nextQuestion, autoNextDelay); }
+  },1000);
+}
+function stopTimer(){ clearInterval(timer); timer=null; }
+
+function nextQuestion(){ idx++; if(idx >= QUESTIONS.length){ endGame(); } else{ renderQuestion(); } }
+function endGame(){ stopTimer(); screenGame.style.display = "none"; screenEnd.style.display = "block"; finalScore.textContent = score; finalTotal.textContent = QUESTIONS.length; }
+
+function startGame({trial=false}={}){
+  const name = document.getElementById("player").value.trim() || "Player";
+  whoName.textContent = name;
+  const sec = parseInt(document.getElementById("sec").value,10);
+  QUESTION_TIME = (!isNaN(sec) && sec>0) ? sec : 18;
+  trialMode = !!trial;
+  const bank = shuffle([...QUESTIONS_BANK]);
+  QUESTIONS = trialMode ? bank.slice(0,5) : bank;
+  idx=0; score=0; scoreEl.textContent = score;
+  screenStart.style.display = "none";
+  screenEnd.style.display = "none";
+  screenGame.style.display = "block";
+  renderQuestion();
+}
+
+/* ====== ปุ่ม ====== */
+document.getElementById("btnStart").addEventListener("click", ()=> startGame({trial:false}));
+document.getElementById("btnTry").addEventListener("click",   ()=> startGame({trial:true}));
+document.getElementById("btnReplay").addEventListener("click", ()=> startGame({trial:false}));
+document.getElementById("btnBack").addEventListener("click", ()=>{ stopTimer(); screenEnd.style.display = "none"; screenStart.style.display = "block"; });
+</script>
+</body>
+</html>
